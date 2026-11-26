@@ -2,6 +2,11 @@
 
 All notable changes to the "xs-vscode" extension will be documented in this file.
 
+## [0.4.1] - 2026-11-26
+
+### Changed
+- Activity Bar icon is now the xs logo's four half-discs, solid, without the square
+
 ## [0.4.0] - 2026-11-20
 
 ### Added
