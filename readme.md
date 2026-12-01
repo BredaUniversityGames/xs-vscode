@@ -7,7 +7,10 @@ Visual Studio Code extension providing comprehensive tooling for the xs game eng
 ### Custom Editors
 
 - **xs package viewer** - Visual editor for `.xs` package files
-- **xs animation editor** - Interactive editor for `.xsanim` animation files with timeline and grid view
+- **xs animation editor** - Editor for `.xsanim` files: pick cells on the sprite sheet grid, build animations in a drag-and-drop timeline, and preview them with onion skinning
+- **xs sprite editor** - Editor for `.xssprite` files: draw, move and resize sprite rectangles on the sheet, edit them numerically, or detect/slice sprites automatically
+
+Both editors support Ctrl/Cmd + wheel to zoom, Space + drag to pan, inline rename (F2) and VS Code undo/redo.
 
 ### xs Activity Bar
 

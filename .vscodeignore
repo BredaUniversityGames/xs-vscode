@@ -3,6 +3,8 @@
 out/**
 node_modules/**
 !node_modules/@vscode/webview-ui-toolkit/dist/toolkit.js
+!node_modules/@vscode/codicons/dist/codicon.css
+!node_modules/@vscode/codicons/dist/codicon.ttf
 src/**
 !src/**/animationEditorWebview.css
 !src/**/animationEditorWebview.js
@@ -10,6 +12,8 @@ src/**
 !src/**/spriteEditorWebview.js
 !src/**/tilesEditorWebview.css
 !src/**/tilesEditorWebview.js
+!src/**/sheetEditorKit.css
+!src/**/sheetEditorKit.js
 .gitignore
 .yarnrc
 esbuild.js

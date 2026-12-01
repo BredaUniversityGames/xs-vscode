@@ -2,6 +2,21 @@
 
 All notable changes to the "xs-vscode" extension will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+- Redesigned the animation and sprite editors on a shared, VS Code-native layout: toolbar, resizable side panels, inspector, status bar, and light/dark/high-contrast theming
+- Sheet view pans and zooms smoothly (Ctrl/Cmd + wheel or pinch to zoom at the cursor, Space or middle-drag to pan, `0` fit, `1` 100%) with a pixel grid at high zoom and a checkerboard you can switch between theme, dark and light (`B`)
+- Naming, renaming and deleting happen inline (F2, double-click, Del) instead of through modal prompts; undo with Ctrl/Cmd+Z
+- Images load from `[game]/` paths relative to the folder with `project.json`, plain paths relative to the file, and reload when the image changes on disk
+- Icons ship with the extension instead of loading from a CDN; the editors run under a strict Content Security Policy
+
+### Added
+- Sprite editor: list with thumbnails and filter, numeric X/Y/W/H fields (drag a label to adjust), snap-to-grid, handles on all edges, arrow-key nudging, duplicate, pixel position and colour readout, **Detect sprites** (one sprite per separate shape) and **Slice into grid**; "Fit to content" now ignores neighbours the rectangle only clips
+- Animation editor: click, Ctrl/Cmd+click, Shift+click and drag to select cells; double-click or Enter appends them; drag selected cells straight into the timeline
+- Animation editor timeline: drag to reorder, multi-select, Delete, Alt+←/→ to move frames, duplicate and reverse; the playing frame is highlighted on the sheet
+- Animation editor preview: scrubber, onion skin, background and scale options; animated thumbnails in the animation list; frame-order badges on the sheet and warnings for frames outside the grid
+
 ## [0.4.1] - 2026-11-26
 
 ### Changed
