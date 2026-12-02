@@ -2,7 +2,7 @@
 
 All notable changes to the "xs-vscode" extension will be documented in this file.
 
-## [Unreleased]
+## [0.5.0] - 2026-12-01
 
 ### Changed
 - Redesigned the animation and sprite editors on a shared, VS Code-native layout: toolbar, resizable side panels, inspector, status bar, and light/dark/high-contrast theming
